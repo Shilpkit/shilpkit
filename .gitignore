@@ -222,6 +222,18 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Node
+# Node / Next.js
 node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files: never commit secrets. .env.example is the only one tracked.
 .env
+.env.*
+!.env.example
