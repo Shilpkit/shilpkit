@@ -237,3 +237,6 @@ pnpm-debug.log*
 .env
 .env.*
 !.env.example
+
+# The Python "lib/" rule above also matches the web app's source folder.
+!apps/web/lib/
